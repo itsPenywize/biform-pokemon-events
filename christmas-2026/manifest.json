@@ -1,0 +1,60 @@
+{
+  "event": "Christmas 2026",
+  "eventId": "christmas-2026",
+  "pokemon": [
+    {
+      "eventPokemonId": "christmas-2026-christmas-heracross",
+      "basePokemonId": 214,
+      "basePokemonName": "Heracross",
+      "displayName": "Christmas Heracross",
+      "rarity": "event",
+      "weight": 1,
+      "normalImage": "Christmas_Heracross.png"
+    },
+    {
+      "eventPokemonId": "christmas-2026-christmas-squirtle",
+      "basePokemonId": 7,
+      "basePokemonName": "Squirtle",
+      "displayName": "Christmas Squirtle",
+      "rarity": "event",
+      "weight": 1,
+      "normalImage": "Christmas_Squirtle.png"
+    },
+    {
+      "eventPokemonId": "christmas-2026-delivery-dragonite",
+      "basePokemonId": 149,
+      "basePokemonName": "Dragonite",
+      "displayName": "Delivery Dragonite",
+      "rarity": "event",
+      "weight": 1,
+      "normalImage": "Delivery_Dragonite.png"
+    },
+    {
+      "eventPokemonId": "christmas-2026-holly-jolly-bulbasaur",
+      "basePokemonId": 1,
+      "basePokemonName": "Bulbasaur",
+      "displayName": "Holly Jolly Bulbasaur",
+      "rarity": "event",
+      "weight": 1,
+      "normalImage": "Holly_Jolly_Bulbasaur.png"
+    },
+    {
+      "eventPokemonId": "christmas-2026-treekachu",
+      "basePokemonId": 25,
+      "basePokemonName": "Pikachu",
+      "displayName": "Treekachu",
+      "rarity": "event",
+      "weight": 1,
+      "normalImage": "Treekachu.png"
+    },
+    {
+      "eventPokemonId": "christmas-2026-winter-eevee",
+      "basePokemonId": 133,
+      "basePokemonName": "Eevee",
+      "displayName": "Winter Eevee",
+      "rarity": "event",
+      "weight": 1,
+      "normalImage": "Winter_Eevee.png"
+    }
+  ]
+}
